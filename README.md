@@ -148,6 +148,6 @@ Audio-prompt based TTS models like Pocket-TTS can "swallow" the first word into 
 - **🔄 Last Run**: 2026-01-20 00:30:58 UTC
 - **Last Upstream SHA**: 6f9dd250c24ee85cecc5587902a684f0d82b2a0d 
 ## 📅 Release Status
-- **⏳ Last Build On**: 2026-12-01 14:36:24 UTC
-- **🔄 Last Run**: 2026-12-01 14:36:24 UTC
-- **Last Upstream SHA**: 2da0861803db7b4ddced8ad08330ea98f3fdd4a7
+- **⏳ Last Build On**: 2026-12-02 20:22:39 UTC
+- **🔄 Last Run**: 2026-12-02 20:22:39 UTC
+- **Last Upstream SHA**: d64f7e03af12124a74219ded34dddc18e58c02ee
